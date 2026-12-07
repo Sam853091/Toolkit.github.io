@@ -9,6 +9,8 @@ An independent browser toolbox inspired by [Abhinav Jha’s Jellykit](https://je
 - **Author**: Vibe Coded By Vishal Arora ([`@arorabuilds`](https://x.com/arorabuilds)) · `wickedcroc@gmail.com`
 - **License**: [MIT](./LICENSE)
 
+ToolBox runs in your browser, so I don’t have server costs. Save your coffee money and follow me on X at [@arorabuilds](https://x.com/arorabuilds) if it helped.
+
 ---
 
 ## Highlights
