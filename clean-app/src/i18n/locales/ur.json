@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — 548+ مفت آف لائن براؤزر ٹولز",
+    "homeTitle": "ToolBox — 548+ مفت آف لائن براؤزر ٹولز",
     "homeDescription": "تصاویر، PDFs، ڈیٹا، کوڈ، فائلیں اور LaTeX آپ کے براؤزر میں 100% مقامی طور پر پروسیس ہوتے ہیں۔ کوئی اپ لوڈ نہیں، کوئی ٹریکنگ نہیں۔"
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "ہر چیز تلاش کریں",
     "home": "ہوم",
     "recent": "حالیہ",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · آپ کے براؤزر میں چلتا ہے",
+    "eyebrow": "ToolBox · آپ کے براؤزر میں چلتا ہے",
     "usersBadge": "3.0000000+ صارفین",
     "headlinePart1": "ہر وہ چیز جو آپ کو چاہیے۔",
     "headlinePart2": "سیدھا آپ کے",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "جگہ کے لیے WICKEDCROC کو ای میل کریں",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ صارفین ←",
     "sponsorEmailArrow": "wickedcroc@gmail.com ←",
-    "sponsorReach": "Jellykit Site پر 3.0000000+ صارفین تک پہنچیں",
+    "sponsorReach": "ToolBox پر 3.0000000+ صارفین تک پہنچیں",
     "categoriesHeading": "12 مقامی زمرے دیکھیں",
     "categoriesSub": "ہر ٹول آپ کے براؤزر ٹیب کے اندر آف لائن چلتا ہے۔",
     "popularHeading": "نمایاں مقامی ٹولز"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "کیرئیر اور اسپانسرز",
-      "subtitle": "Jellykit Site کو اسپانسر کریں یا زیرو سرور براؤزر سافٹ ویئر پر تعاون کریں۔",
+      "subtitle": "ToolBox کو اسپانسر کریں یا زیرو سرور براؤزر سافٹ ویئر پر تعاون کریں۔",
       "reachBadge": "3.0000000+ صارفین · 548+ مقامی ٹولز · 100% آف لائن اور نجی",
       "sponsorCardTitle": "اسپانسر جگہ دستیاب ہے",
-      "sponsorCardBody": "Jellykit Site بغیر کسی بیک اینڈ سرور اور بغیر کسی ٹریکنگ کے چلتا ہے۔ ڈیش بورڈ پر براہِ راست ڈویلپرز، ڈیزائنرز، مصنفین اور رازداری پسند صارفین تک پہنچیں۔",
+      "sponsorCardBody": "ToolBox بغیر کسی بیک اینڈ سرور اور بغیر کسی ٹریکنگ کے چلتا ہے۔ ڈیش بورڈ پر براہِ راست ڈویلپرز، ڈیزائنرز، مصنفین اور رازداری پسند صارفین تک پہنچیں۔",
       "sponsorCta": "جگہ کے لیے wickedcroc کو ای میل کریں",
       "collabTitle": "اوپن سورس اور مہارت",
       "collabBody": "Vishal Arora (@arorabuilds) کا تیار کردہ۔ اسپانسر سلاٹ لینے، لوکل فرسٹ ٹول انضمام تجویز کرنے، یا تعاون کرنے میں دلچسپی رکھتے ہیں؟ ای میل یا X پر براہِ راست رابطہ کریں۔"
@@ -161,7 +161,7 @@
       "title": "رازداری کی پالیسی",
       "subtitle": "100% کلائنٹ سائیڈ عمل درآمد۔ صفر اپ لوڈز، صفر اینالیٹکس، صفر ٹریکنگ۔",
       "promiseTitle": "آپ کی فائلیں کبھی اس ڈیوائس سے باہر نہیں جاتیں",
-      "promiseBody": "Jellykit Site آپ کے براؤزر ٹیب کے اندر ہی Web APIs اور WebAssembly کے ذریعے تصاویر، PDFs، آڈیو، ویڈیو، CSV/JSON ڈیٹا، کرپٹوگرافی اور LaTeX دستاویزات کو پروسیس کرتا ہے۔",
+      "promiseBody": "ToolBox آپ کے براؤزر ٹیب کے اندر ہی Web APIs اور WebAssembly کے ذریعے تصاویر، PDFs، آڈیو، ویڈیو، CSV/JSON ڈیٹا، کرپٹوگرافی اور LaTeX دستاویزات کو پروسیس کرتا ہے۔",
       "storageTitle": "آپ کی ڈیوائس پر مقامی طور پر کیا محفوظ ہوتا ہے",
       "storageItems": [
         "UI ترجیحات کے لیے localStorage میں jk_theme، jk_locale، jk_sidebar_collapsed اور jk_support_dismissed۔",
@@ -209,7 +209,7 @@
     "statusReady": "تیار · مقامی عمل درآمد",
     "loadingTool": "مقامی ٹول ماڈیول لوڈ ہو رہا ہے...",
     "toolUnavailableTitle": "ٹول ماڈیول بیچ لوڈ کے انتظار میں ہے",
-    "toolUnavailableDesc": "اس ٹول کا راستہ Jellykit Site کیٹلاگ میں محفوظ ہے اور اس کا زمرہ بیچ لوڈ ہونے پر فعال ہو جائے گا۔",
+    "toolUnavailableDesc": "اس ٹول کا راستہ ToolBox کیٹلاگ میں محفوظ ہے اور اس کا زمرہ بیچ لوڈ ہونے پر فعال ہو جائے گا۔",
     "favoriteAdd": "پسندیدہ میں شامل کریں",
     "favoriteRemove": "پسندیدہ سے ہٹائیں"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "کوئی سرور لاگت نہیں",
-      "title": "Jellykit Site کو سپورٹ کریں",
+      "title": "ToolBox کو سپورٹ کریں",
       "message": "میرے کوئی سرور اخراجات نہیں ہیں، اس لیے مجھے کافی مت پلائیں — اس کے بجائے مجھے X پر فالو کریں!",
       "cta": "X پر @arorabuilds کو فالو کریں",
       "later": "شاید بعد میں",

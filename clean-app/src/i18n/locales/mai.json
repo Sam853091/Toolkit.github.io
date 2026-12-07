@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — 548+ निःशुल्क ऑफलाइन ब्राउज़र टूल",
+    "homeTitle": "ToolBox — 548+ निःशुल्क ऑफलाइन ब्राउज़र टूल",
     "homeDescription": "चित्र, PDF, डेटा, कोड, फाइल आ LaTeX सभ 100% अहाँक ब्राउज़र मे स्थानीय रूप सँ प्रोसेस होइत अछि। कोनो अपलोड नहि, कोनो ट्रैकिंग नहि।"
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "सभ किछु ताकू",
     "home": "होम",
     "recent": "हालक",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · अहाँक ब्राउज़र मे चलैत अछि",
+    "eyebrow": "ToolBox · अहाँक ब्राउज़र मे चलैत अछि",
     "usersBadge": "3.0000000+ उपयोगकर्ता",
     "headlinePart1": "सभ आवश्यक टूल जे अहाँक चाहि।",
     "headlinePart2": "सीधे अहाँक",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "स्थान लेल WICKEDCROC केँ ईमेल करू",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ उपयोगकर्ता →",
     "sponsorEmailArrow": "wickedcroc@gmail.com →",
-    "sponsorReach": "Jellykit Site पर 3.0000000+ उपयोगकर्ता धरि पहुँचू",
+    "sponsorReach": "ToolBox पर 3.0000000+ उपयोगकर्ता धरि पहुँचू",
     "categoriesHeading": "12 गोट लोकल श्रेणी देखू",
     "categoriesSub": "प्रत्येक टूल अहाँक ब्राउज़र टैबक भीतर बिना इंटरनेट केँ चलैत अछि।",
     "popularHeading": "प्रमुख लोकल टूल्स"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "करियर आ प्रायोजक",
-      "subtitle": "Jellykit Site केँ प्रायोजित करू अथवा बिना सर्वर वला ब्राउज़र सॉफ्टवेयर पर सहयोग करू।",
+      "subtitle": "ToolBox केँ प्रायोजित करू अथवा बिना सर्वर वला ब्राउज़र सॉफ्टवेयर पर सहयोग करू।",
       "reachBadge": "3.0000000+ उपयोगकर्ता · 548+ लोकल टूल · 100% ऑफलाइन आ निजी",
       "sponsorCardTitle": "प्रायोजक स्थान उपलब्ध अछि",
-      "sponsorCardBody": "Jellykit Site बिना कोनो बैकएंड सर्वर आ बिना कोनो ट्रैकिंग केँ चलैत अछि। डैशबोर्ड पर सीधे डेवलपर, डिजाइनर, लेखक आ गोपनीयता-सचेत उपयोगकर्ता धरि पहुँचू।",
+      "sponsorCardBody": "ToolBox बिना कोनो बैकएंड सर्वर आ बिना कोनो ट्रैकिंग केँ चलैत अछि। डैशबोर्ड पर सीधे डेवलपर, डिजाइनर, लेखक आ गोपनीयता-सचेत उपयोगकर्ता धरि पहुँचू।",
       "sponsorCta": "स्थान लेल wickedcroc केँ ईमेल करू",
       "collabTitle": "ओपन सोर्स आ कौशल",
       "collabBody": "Vishal Arora (@arorabuilds) द्वारा निर्मित। कोनो स्लॉट प्रायोजित करबाक, लोकल-फर्स्ट टूल एकीकरणक प्रस्ताव देबाक वा सहयोग करबाक इच्छुक छी? सीधे ईमेल अथवा X पर संपर्क करू।"
@@ -161,7 +161,7 @@
       "title": "गोपनीयता नीति",
       "subtitle": "100% क्लाइंट-साइड निष्पादन। शून्य अपलोड, शून्य एनालिटिक्स, शून्य ट्रैकिंग।",
       "promiseTitle": "अहाँक फाइल कहियो एहि डिवाइस सँ बाहर नहि जाइत अछि",
-      "promiseBody": "Jellykit Site Web API आ WebAssembly क उपयोग सँ चित्र, PDF, ऑडियो, वीडियो, CSV/JSON डेटा, क्रिप्टोग्राफी आ LaTeX दस्तावेज़ केवल अहाँक ब्राउज़र टैबक भीतर प्रोसेस करैत अछि।",
+      "promiseBody": "ToolBox Web API आ WebAssembly क उपयोग सँ चित्र, PDF, ऑडियो, वीडियो, CSV/JSON डेटा, क्रिप्टोग्राफी आ LaTeX दस्तावेज़ केवल अहाँक ब्राउज़र टैबक भीतर प्रोसेस करैत अछि।",
       "storageTitle": "अहाँक डिवाइस पर स्थानीय रूप सँ की सहेजल जाइत अछि",
       "storageItems": [
         "UI प्राथमिकताक लेल localStorage मे jk_theme, jk_locale, jk_sidebar_collapsed आ jk_support_dismissed।",
@@ -209,7 +209,7 @@
     "statusReady": "तैयार · लोकल निष्पादन",
     "loadingTool": "लोकल टूल मॉड्यूल लोड भ रहल अछि...",
     "toolUnavailableTitle": "टूल मॉड्यूल बैच लोडक प्रतीक्षा मे अछि",
-    "toolUnavailableDesc": "ई टूल मार्ग Jellykit Site कैटलॉग मे सुरक्षित अछि आ एकर श्रेणी बैच लोड होइतहि सक्रिय भ जायत।",
+    "toolUnavailableDesc": "ई टूल मार्ग ToolBox कैटलॉग मे सुरक्षित अछि आ एकर श्रेणी बैच लोड होइतहि सक्रिय भ जायत।",
     "favoriteAdd": "पसंदीदा मे जोड़ू",
     "favoriteRemove": "पसंदीदा सँ हटाउ"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "कोनो सर्वर खर्च नहि",
-      "title": "Jellykit Site केँ सहयोग करू",
+      "title": "ToolBox केँ सहयोग करू",
       "message": "हमर कोनो सर्वर खर्च नहि अछि, तैं हमरा लेल कॉफी नहि कीनू — ओकर बदला X पर फॉलो करू!",
       "cta": "X पर @arorabuilds केँ फॉलो करू",
       "later": "फेर कहियो",

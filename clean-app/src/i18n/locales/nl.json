@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — 548+ Gratis Offline Browsertools",
+    "homeTitle": "ToolBox — 548+ Gratis Offline Browsertools",
     "homeDescription": "Afbeeldingen, PDF's, data, code, bestanden en LaTeX 100% lokaal verwerkt in je browser. Geen uploads, geen tracking."
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "Alles doorzoeken",
     "home": "Home",
     "recent": "Recent",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · DRAAIT IN JE BROWSER",
+    "eyebrow": "ToolBox · DRAAIT IN JE BROWSER",
     "usersBadge": "3.0000000+ GEBRUIKERS",
     "headlinePart1": "ALLES WAT JE NODIG HEBT.",
     "headlinePart2": "GEWOON IN JE",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "MAIL WICKEDCROC VOOR EEN PLEK",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ gebruikers →",
     "sponsorEmailArrow": "wickedcroc@gmail.com →",
-    "sponsorReach": "Bereik 3.0000000+ gebruikers op Jellykit Site",
+    "sponsorReach": "Bereik 3.0000000+ gebruikers op ToolBox",
     "categoriesHeading": "Blader door 12 lokale categorieën",
     "categoriesSub": "Elke tool draait offline in je browsertabblad.",
     "popularHeading": "Uitgelichte lokale tools"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "Carrière & Sponsors",
-      "subtitle": "Sponsor Jellykit Site of werk samen aan browsersoftware zonder servers.",
+      "subtitle": "Sponsor ToolBox of werk samen aan browsersoftware zonder servers.",
       "reachBadge": "3.0000000+ gebruikers · 548+ lokale tools · 100% offline & privé",
       "sponsorCardTitle": "Sponsorplek beschikbaar",
-      "sponsorCardBody": "Jellykit Site draait zonder backend-servers en zonder tracking. Bereik ontwikkelaars, ontwerpers, schrijvers en privacybewuste gebruikers rechtstreeks op het dashboard.",
+      "sponsorCardBody": "ToolBox draait zonder backend-servers en zonder tracking. Bereik ontwikkelaars, ontwerpers, schrijvers en privacybewuste gebruikers rechtstreeks op het dashboard.",
       "sponsorCta": "Mail wickedcroc voor een plek",
       "collabTitle": "Open Source & Vakmanschap",
       "collabBody": "Gebouwd door Vishal Arora (@arorabuilds). Interesse in het sponsoren van een plek, het voorstellen van een lokale tool-integratie of samenwerken? Neem rechtstreeks contact op via e-mail of op X."
@@ -161,7 +161,7 @@
       "title": "Privacybeleid",
       "subtitle": "100% client-side uitvoering. Geen uploads, geen analyses, geen tracking.",
       "promiseTitle": "Je bestanden verlaten dit apparaat nooit",
-      "promiseBody": "Jellykit Site verwerkt afbeeldingen, PDF's, audio, video, CSV/JSON-data, cryptografie en LaTeX-documenten uitsluitend binnen je browsertabblad met behulp van Web API's en WebAssembly.",
+      "promiseBody": "ToolBox verwerkt afbeeldingen, PDF's, audio, video, CSV/JSON-data, cryptografie en LaTeX-documenten uitsluitend binnen je browsertabblad met behulp van Web API's en WebAssembly.",
       "storageTitle": "Wat lokaal op je apparaat wordt opgeslagen",
       "storageItems": [
         "jk_theme, jk_locale, jk_sidebar_collapsed en jk_support_dismissed in localStorage voor UI-voorkeuren.",
@@ -209,7 +209,7 @@
     "statusReady": "Gereed · lokale uitvoering",
     "loadingTool": "Lokale toolmodule laden...",
     "toolUnavailableTitle": "Toolmodule wacht op batch-lading",
-    "toolUnavailableDesc": "Deze toolroute is gereserveerd in de Jellykit Site-catalogus en wordt geactiveerd zodra het categoriepakket geladen is.",
+    "toolUnavailableDesc": "Deze toolroute is gereserveerd in de ToolBox-catalogus en wordt geactiveerd zodra het categoriepakket geladen is.",
     "favoriteAdd": "Toevoegen aan favorieten",
     "favoriteRemove": "Verwijderen uit favorieten"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "GEEN SERVERKOSTEN",
-      "title": "Steun Jellykit Site",
+      "title": "Steun ToolBox",
       "message": "Ik heb geen serverkosten, dus koop geen kop koffie voor me — volg me in plaats daarvan op X!",
       "cta": "Volg @arorabuilds op X",
       "later": "Misschien later",

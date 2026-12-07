@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — 548+ 무료 오프라인 브라우저 도구",
+    "homeTitle": "ToolBox — 548+ 무료 오프라인 브라우저 도구",
     "homeDescription": "이미지, PDF, 데이터, 코드, 파일 및 LaTeX를 브라우저에서 100% 로컬로 처리합니다. 업로드 없음, 추적 없음."
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "전체 검색",
     "home": "홈",
     "recent": "최근 기록",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · 브라우저에서 바로 실행",
+    "eyebrow": "ToolBox · 브라우저에서 바로 실행",
     "usersBadge": "3.0000000+ 사용자",
     "headlinePart1": "필요한 모든 도구.",
     "headlinePart2": "바로 당신의",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "스폰서 문의를 위해 WICKEDCROC에게 이메일 보내기",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ 사용자 →",
     "sponsorEmailArrow": "wickedcroc@gmail.com →",
-    "sponsorReach": "Jellykit Site에서 3.0000000+명의 사용자에게 도달하세요",
+    "sponsorReach": "ToolBox에서 3.0000000+명의 사용자에게 도달하세요",
     "categoriesHeading": "12개 로컬 카테고리 둘러보기",
     "categoriesSub": "모든 도구는 브라우저 탭 안에서 오프라인으로 실행됩니다.",
     "popularHeading": "추천 로컬 도구"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "커리어 및 스폰서",
-      "subtitle": "Jellykit Site를 후원하거나 서버 없는 브라우저 소프트웨어 개발에 협업하세요.",
+      "subtitle": "ToolBox를 후원하거나 서버 없는 브라우저 소프트웨어 개발에 협업하세요.",
       "reachBadge": "3.0000000+ 사용자 · 548+ 로컬 도구 · 100% 오프라인 및 프라이빗",
       "sponsorCardTitle": "스폰서 자리 가능",
-      "sponsorCardBody": "Jellykit Site는 백엔드 서버와 추적 없이 실행됩니다. 대시보드에서 개발자, 디자이너, 작가 및 개인정보 보호를 중시하는 사용자들에게 직접 다가가 보세요.",
+      "sponsorCardBody": "ToolBox는 백엔드 서버와 추적 없이 실행됩니다. 대시보드에서 개발자, 디자이너, 작가 및 개인정보 보호를 중시하는 사용자들에게 직접 다가가 보세요.",
       "sponsorCta": "스폰서 문의를 위해 wickedcroc에게 이메일 보내기",
       "collabTitle": "오픈 소스 및 장인정신",
       "collabBody": "Vishal Arora (@arorabuilds) 제작. 스폰서 슬롯 후원, 로컬 우선 도구 통합 제안 또는 협업에 관심이 있으신가요? 이메일이나 X로 직접 연락해 주세요."
@@ -161,7 +161,7 @@
       "title": "개인정보 처리방침",
       "subtitle": "100% 클라이언트 측 실행. 업로드 없음, 애널리틱스 없음, 추적 없음.",
       "promiseTitle": "파일은 이 기기를 절대 떠나지 않습니다",
-      "promiseBody": "Jellykit Site는 Web API와 WebAssembly를 사용하여 브라우저 탭 내부에서만 이미지, PDF, 오디오, 비디오, CSV/JSON 데이터, 암호화 및 LaTeX 문서를 처리합니다.",
+      "promiseBody": "ToolBox는 Web API와 WebAssembly를 사용하여 브라우저 탭 내부에서만 이미지, PDF, 오디오, 비디오, CSV/JSON 데이터, 암호화 및 LaTeX 문서를 처리합니다.",
       "storageTitle": "기기에 로컬로 저장되는 항목",
       "storageItems": [
         "UI 환경설정을 위해 localStorage에 저장되는 jk_theme, jk_locale, jk_sidebar_collapsed 및 jk_support_dismissed.",
@@ -209,7 +209,7 @@
     "statusReady": "준비 완료 · 로컬 실행",
     "loadingTool": "로컬 도구 모듈 불러오는 중...",
     "toolUnavailableTitle": "도구 모듈 배치 로드 대기 중",
-    "toolUnavailableDesc": "이 도구 경로는 Jellykit Site 카탈로그에 예약되어 있으며 해당 카테고리 배치가 로드되면 활성화됩니다.",
+    "toolUnavailableDesc": "이 도구 경로는 ToolBox 카탈로그에 예약되어 있으며 해당 카테고리 배치가 로드되면 활성화됩니다.",
     "favoriteAdd": "즐겨찾기에 추가",
     "favoriteRemove": "즐겨찾기에서 제거"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "서버 비용 없음",
-      "title": "Jellykit Site 응원하기",
+      "title": "ToolBox 응원하기",
       "message": "서버 비용이 전혀 들지 않으니 커피는 사주지 마시고 — 대신 X에서 팔로우해 주세요!",
       "cta": "X에서 @arorabuilds 팔로우하기",
       "later": "나중에 하기",

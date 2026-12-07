@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — 548+ Công Cụ Trình Duyệt Ngoại Tuyến Miễn Phí",
+    "homeTitle": "ToolBox — 548+ Công Cụ Trình Duyệt Ngoại Tuyến Miễn Phí",
     "homeDescription": "Xử lý hình ảnh, PDF, dữ liệu, mã nguồn, tệp tin và LaTeX 100% cục bộ ngay trên trình duyệt. Không tải lên, không theo dõi."
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "Tìm kiếm mọi thứ",
     "home": "Trang chủ",
     "recent": "Gần đây",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · CHẠY TRONG TRÌNH DUYỆT CỦA BẠN",
+    "eyebrow": "ToolBox · CHẠY TRONG TRÌNH DUYỆT CỦA BẠN",
     "usersBadge": "3.0000000+ NGƯỜI DÙNG",
     "headlinePart1": "MỌI THỨ BẠN CẦN.",
     "headlinePart2": "NGAY TRONG",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "GỬI EMAIL CHO WICKEDCROC ĐỂ ĐẶT VỊ TRÍ",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ người dùng →",
     "sponsorEmailArrow": "wickedcroc@gmail.com →",
-    "sponsorReach": "Tiếp cận 3.0000000+ người dùng trên Jellykit Site",
+    "sponsorReach": "Tiếp cận 3.0000000+ người dùng trên ToolBox",
     "categoriesHeading": "Khám phá 12 danh mục cục bộ",
     "categoriesSub": "Mọi công cụ đều chạy ngoại tuyến ngay trong tab trình duyệt của bạn.",
     "popularHeading": "Công cụ cục bộ nổi bật"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "Hợp tác & Tài trợ",
-      "subtitle": "Tài trợ cho Jellykit Site hoặc hợp tác phát triển phần mềm trình duyệt không máy chủ.",
+      "subtitle": "Tài trợ cho ToolBox hoặc hợp tác phát triển phần mềm trình duyệt không máy chủ.",
       "reachBadge": "3.0000000+ người dùng · 548+ Công cụ cục bộ · 100% Ngoại tuyến & Riêng tư",
       "sponsorCardTitle": "Còn trống vị trí tài trợ",
-      "sponsorCardBody": "Jellykit Site vận hành không máy chủ phụ trợ và không theo dõi. Tiếp cận trực tiếp các lập trình viên, nhà thiết kế, người viết lách và người dùng đề cao quyền riêng tư ngay trên bảng điều khiển.",
+      "sponsorCardBody": "ToolBox vận hành không máy chủ phụ trợ và không theo dõi. Tiếp cận trực tiếp các lập trình viên, nhà thiết kế, người viết lách và người dùng đề cao quyền riêng tư ngay trên bảng điều khiển.",
       "sponsorCta": "Gửi email cho wickedcroc để đặt vị trí",
       "collabTitle": "Mã nguồn mở & Chế tác",
       "collabBody": "Được xây dựng bởi Vishal Arora (@arorabuilds). Bạn muốn tài trợ vị trí, đề xuất tích hợp công cụ ưu tiên cục bộ hoặc hợp tác? Hãy liên hệ trực tiếp qua email hoặc trên X."
@@ -161,7 +161,7 @@
       "title": "Chính sách quyền riêng tư",
       "subtitle": "Thực thi 100% phía máy khách. Không tải lên, không phân tích, không theo dõi.",
       "promiseTitle": "Tệp của bạn không bao giờ rời khỏi thiết bị này",
-      "promiseBody": "Jellykit Site xử lý hình ảnh, PDF, âm thanh, video, dữ liệu CSV/JSON, mật mã học và tài liệu LaTeX hoàn toàn bên trong tab trình duyệt của bạn bằng Web API và WebAssembly.",
+      "promiseBody": "ToolBox xử lý hình ảnh, PDF, âm thanh, video, dữ liệu CSV/JSON, mật mã học và tài liệu LaTeX hoàn toàn bên trong tab trình duyệt của bạn bằng Web API và WebAssembly.",
       "storageTitle": "Những gì được lưu trữ cục bộ trên thiết bị của bạn",
       "storageItems": [
         "jk_theme, jk_locale, jk_sidebar_collapsed và jk_support_dismissed trong localStorage cho tùy chọn giao diện.",
@@ -209,7 +209,7 @@
     "statusReady": "Sẵn sàng · thực thi cục bộ",
     "loadingTool": "Đang tải mô-đun công cụ cục bộ...",
     "toolUnavailableTitle": "Mô-đun công cụ đang chờ tải theo gói",
-    "toolUnavailableDesc": "Đường dẫn công cụ này được dành sẵn trong danh mục Jellykit Site và sẽ kích hoạt khi gói danh mục được tải.",
+    "toolUnavailableDesc": "Đường dẫn công cụ này được dành sẵn trong danh mục ToolBox và sẽ kích hoạt khi gói danh mục được tải.",
     "favoriteAdd": "Thêm vào mục yêu thích",
     "favoriteRemove": "Xóa khỏi mục yêu thích"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "KHÔNG PHÍ MÁY CHỦ",
-      "title": "Ủng hộ Jellykit Site",
+      "title": "Ủng hộ ToolBox",
       "message": "Tôi không tốn chi phí máy chủ nên đừng mua cà phê cho tôi — hãy theo dõi tôi trên X nhé!",
       "cta": "Theo dõi @arorabuilds trên X",
       "later": "Để sau",

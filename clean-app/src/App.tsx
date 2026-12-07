@@ -331,13 +331,13 @@ export default function App() {
     if (route.kind === 'home') {
       document.title = t('meta.homeTitle');
     } else if (route.kind === 'tool') {
-      document.title = `${toolMeta(route.slug).name} — Jellykit Site`;
+      document.title = `${toolMeta(route.slug).name} — ToolBox`;
     } else if (route.kind === 'category') {
-      document.title = `${t(`categories.${route.category}.name`)} — Jellykit Site`;
+      document.title = `${t(`categories.${route.category}.name`)} — ToolBox`;
     } else if (route.kind !== 'not-found') {
-      document.title = `${t(`nav.${route.kind}`)} — Jellykit Site`;
+      document.title = `${t(`nav.${route.kind}`)} — ToolBox`;
     } else {
-      document.title = `404 — Jellykit Site`;
+      document.title = `404 — ToolBox`;
     }
   }, [route, t, toolMeta]);
 

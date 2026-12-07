@@ -71,7 +71,7 @@ function getMetaForRoute(route, locale) {
   const dict = dicts[locale] || dicts.en;
   if (route === '/') {
     return {
-      title: dict?.meta?.homeTitle || 'Jellykit Site — 548+ Free Offline Browser Tools',
+      title: dict?.meta?.homeTitle || 'ToolBox — 548+ Free Offline Browser Tools',
       description:
         dict?.meta?.homeDescription ||
         'Images, PDFs, data, code, files, and LaTeX processed 100% locally in your browser. Zero uploads, zero tracking.'
@@ -82,10 +82,10 @@ function getMetaForRoute(route, locale) {
     const toolEntry = dict?.tools?.[slug] || dicts.en?.tools?.[slug];
     const name = toolEntry?.name || titleCaseSlug(slug);
     return {
-      title: `${name} — Jellykit Site`,
+      title: `${name} — ToolBox`,
       description:
         toolEntry?.shortDesc ||
-        `Free offline ${name} running directly in your browser with Jellykit Site. Nothing leaves your device.`
+        `Free offline ${name} running directly in your browser with ToolBox. Nothing leaves your device.`
     };
   }
   const pageKey = route.replace(/^\/|\/$/g, '');
@@ -96,8 +96,8 @@ function getMetaForRoute(route, locale) {
     dicts.en?.nav?.[pageKey] ||
     titleCaseSlug(pageKey);
   return {
-    title: `${label} — Jellykit Site`,
-    description: `${label} on Jellykit Site — 548+ private, 100% offline browser tools.`
+    title: `${label} — ToolBox`,
+    description: `${label} on ToolBox — 548+ private, 100% offline browser tools.`
   };
 }
 

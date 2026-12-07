@@ -30,7 +30,7 @@ export function CareerSponsorsPage() {
         <div className="flex items-start gap-4">
           <img
             src={resolveAssetUrl('icon.svg')}
-            alt="Jellykit Site"
+            alt="ToolBox"
             width={48}
             height={48}
             className="w-12 h-12 shrink-0"

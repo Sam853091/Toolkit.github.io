@@ -168,7 +168,7 @@ export function Sidebar({
         >
           <img
             src={resolveAssetUrl('icon.svg')}
-            alt="Jellykit Site"
+            alt="ToolBox"
             width={28}
             height={28}
             className="w-7 h-7 shrink-0"

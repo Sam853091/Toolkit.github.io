@@ -20,8 +20,7 @@ const targetLocales = localesArg
   : allLocales;
 
 const BRAND_STRINGS = [
-  'Jellykit Site',
-  'JELLYKIT SITE',
+  'ToolBox',
   'Vishal Arora',
   '@arorabuilds',
   'wickedcroc@gmail.com'

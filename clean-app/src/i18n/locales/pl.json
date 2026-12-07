@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — Ponad 548 darmowych narzędzi offline w przeglądarce",
+    "homeTitle": "ToolBox — Ponad 548 darmowych narzędzi offline w przeglądarce",
     "homeDescription": "Obrazy, pliki PDF, dane, kod, pliki i LaTeX przetwarzane w 100% lokalnie w Twojej przeglądarce. Zero wysyłania, zero śledzenia."
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "Szukaj wszystkiego",
     "home": "Strona główna",
     "recent": "Ostatnie",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · DZIAŁA W TWOJEJ PRZEGLĄDARCE",
+    "eyebrow": "ToolBox · DZIAŁA W TWOJEJ PRZEGLĄDARCE",
     "usersBadge": "3.0000000+ UŻYTKOWNIKÓW",
     "headlinePart1": "WSZYSTKO, CZEGO POTRZEBUJESZ.",
     "headlinePart2": "PROSTO W TWOJEJ",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "NAPISZ DO WICKEDCROC W SPRAWIE MIEJSCA",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ użytkowników →",
     "sponsorEmailArrow": "wickedcroc@gmail.com →",
-    "sponsorReach": "Dotrzyj do 3.0000000+ użytkowników na Jellykit Site",
+    "sponsorReach": "Dotrzyj do 3.0000000+ użytkowników na ToolBox",
     "categoriesHeading": "Przeglądaj 12 lokalnych kategorii",
     "categoriesSub": "Każde narzędzie działa offline w karcie Twojej przeglądarki.",
     "popularHeading": "Polecane narzędzia lokalne"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "Kariera i Sponsorzy",
-      "subtitle": "Zostań sponsorem Jellykit Site lub współpracuj nad oprogramowaniem przeglądarkowym bez serwerów.",
+      "subtitle": "Zostań sponsorem ToolBox lub współpracuj nad oprogramowaniem przeglądarkowym bez serwerów.",
       "reachBadge": "3.0000000+ użytkowników · 548+ narzędzi lokalnych · 100% offline i prywatnie",
       "sponsorCardTitle": "Dostępne miejsce sponsorskie",
-      "sponsorCardBody": "Jellykit Site działa bez serwerów backendowych i bez żadnego śledzenia. Dotrzyj bezpośrednio na panelu do programistów, projektantów, autorów i użytkowników ceniących prywatność.",
+      "sponsorCardBody": "ToolBox działa bez serwerów backendowych i bez żadnego śledzenia. Dotrzyj bezpośrednio na panelu do programistów, projektantów, autorów i użytkowników ceniących prywatność.",
       "sponsorCta": "Napisz do wickedcroc w sprawie miejsca",
       "collabTitle": "Open Source i rzemiosło",
       "collabBody": "Stworzone przez Vishal Arora (@arorabuilds). Chcesz zasponsorować miejsce, zaproponować lokalną integrację narzędzia lub nawiązać współpracę? Odezwij się bezpośrednio e-mailem lub na X."
@@ -161,7 +161,7 @@
       "title": "Polityka prywatności",
       "subtitle": "100% wykonywania po stronie klienta. Zero wysyłania, zero analityki, zero śledzenia.",
       "promiseTitle": "Twoje pliki nigdy nie opuszczają tego urządzenia",
-      "promiseBody": "Jellykit Site przetwarza obrazy, PDF-y, audio, wideo, dane CSV/JSON, kryptografię oraz dokumenty LaTeX wyłącznie w karcie Twojej przeglądarki za pomocą interfejsów Web API i WebAssembly.",
+      "promiseBody": "ToolBox przetwarza obrazy, PDF-y, audio, wideo, dane CSV/JSON, kryptografię oraz dokumenty LaTeX wyłącznie w karcie Twojej przeglądarki za pomocą interfejsów Web API i WebAssembly.",
       "storageTitle": "Co jest przechowywane lokalnie na Twoim urządzeniu",
       "storageItems": [
         "jk_theme, jk_locale, jk_sidebar_collapsed i jk_support_dismissed w localStorage dla preferencji interfejsu.",
@@ -209,7 +209,7 @@
     "statusReady": "Gotowe · wykonanie lokalne",
     "loadingTool": "Ładowanie lokalnego modułu narzędzia...",
     "toolUnavailableTitle": "Moduł narzędzia oczekuje na załadowanie pakietu",
-    "toolUnavailableDesc": "Ta ścieżka narzędzia jest zarezerwowana w katalogu Jellykit Site i aktywuje się po załadowaniu pakietu swojej kategorii.",
+    "toolUnavailableDesc": "Ta ścieżka narzędzia jest zarezerwowana w katalogu ToolBox i aktywuje się po załadowaniu pakietu swojej kategorii.",
     "favoriteAdd": "Dodaj do ulubionych",
     "favoriteRemove": "Usuń z ulubionych"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "ZERO KOSZTÓW SERWERA",
-      "title": "Wesprzyj Jellykit Site",
+      "title": "Wesprzyj ToolBox",
       "message": "Nie ponoszę żadnych kosztów serwera, więc nie stawiaj mi kawy — zamiast tego obserwuj mnie na X!",
       "cta": "Obserwuj @arorabuilds na X",
       "later": "Może później",

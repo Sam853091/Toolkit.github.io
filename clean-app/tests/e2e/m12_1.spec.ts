@@ -43,7 +43,7 @@ test('M12.1 offline full crawl of all 567 routes, localized/RTL routes, and bran
   expect(homeRes?.status()).toBe(200);
   await expect(page.locator('h1')).toBeVisible();
 
-  await expect(page.getByText('Jellykit Site').first()).toBeVisible();
+  await expect(page.getByText('ToolBox').first()).toBeVisible();
   await expect(page.locator('footer')).toContainText('Vishal Arora');
   await expect(page.locator('footer')).toContainText('@arorabuilds');
   await expect(page.locator('footer')).toContainText('wickedcroc@gmail.com');

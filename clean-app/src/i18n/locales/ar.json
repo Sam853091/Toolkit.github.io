@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — +548 أداة متصفح مجانية بدون إنترنت",
+    "homeTitle": "ToolBox — +548 أداة متصفح مجانية بدون إنترنت",
     "homeDescription": "تُعالَج الصور وملفات PDF والبيانات والأكواد والملفات وLaTeX محلياً بنسبة 100% داخل متصفحك. بلا رفع للملفات وبلا تتبع."
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "ابحث في كل شيء",
     "home": "الرئيسية",
     "recent": "الأخيرة",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · يعمل داخل متصفحك",
+    "eyebrow": "ToolBox · يعمل داخل متصفحك",
     "usersBadge": "3.0000000+ مستخدم",
     "headlinePart1": "كل ما تحتاج إليه.",
     "headlinePart2": "مباشرةً داخل",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "راسل WICKEDCROC عبر البريد لحجز مساحة",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ مستخدم ←",
     "sponsorEmailArrow": "wickedcroc@gmail.com ←",
-    "sponsorReach": "اوصل إلى 3.0000000+ مستخدم على Jellykit Site",
+    "sponsorReach": "اوصل إلى 3.0000000+ مستخدم على ToolBox",
     "categoriesHeading": "تصفّح 12 تصنيفاً محلياً",
     "categoriesSub": "تعمل كل أداة دون اتصال بالإنترنت داخل تبويب متصفحك.",
     "popularHeading": "أدوات محلية مميزة"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "الفرص والرعاية",
-      "subtitle": "ارعَ Jellykit Site أو تعاون في بناء برمجيات متصفح بلا خوادم.",
+      "subtitle": "ارعَ ToolBox أو تعاون في بناء برمجيات متصفح بلا خوادم.",
       "reachBadge": "3.0000000+ مستخدم · 548+ أداة محلية · 100% دون إنترنت وبخصوصية تامة",
       "sponsorCardTitle": "مساحة رعاية متاحة",
-      "sponsorCardBody": "يعمل Jellykit Site دون خوادم خلفية ودون أي تتبع. اوصل مباشرة إلى المطورين والمصممين والكتّاب والمستخدمين المهتمين بالخصوصية في لوحة التحكم.",
+      "sponsorCardBody": "يعمل ToolBox دون خوادم خلفية ودون أي تتبع. اوصل مباشرة إلى المطورين والمصممين والكتّاب والمستخدمين المهتمين بالخصوصية في لوحة التحكم.",
       "sponsorCta": "راسل wickedcroc عبر البريد لحجز مساحة",
       "collabTitle": "المصدر المفتوح والإتقان",
       "collabBody": "من تطوير Vishal Arora (@arorabuilds). هل تهتم برعاية مساحة إعلانية، أو اقتراح تكامل أداة محلية أولاً، أو التعاون؟ تواصل مباشرة عبر البريد الإلكتروني أو على X."
@@ -161,7 +161,7 @@
       "title": "سياسة الخصوصية",
       "subtitle": "تنفيذ على جهاز العميل بنسبة 100%. بلا رفع، بلا تحليلات، وبلا تتبع.",
       "promiseTitle": "ملفاتك لا تغادر هذا الجهاز أبداً",
-      "promiseBody": "يعالج Jellykit Site الصور وملفات PDF والصوت والفيديو وبيانات CSV/JSON والتشفير ومستندات LaTeX حصرياً داخل تبويب متصفحك باستخدام Web APIs وWebAssembly.",
+      "promiseBody": "يعالج ToolBox الصور وملفات PDF والصوت والفيديو وبيانات CSV/JSON والتشفير ومستندات LaTeX حصرياً داخل تبويب متصفحك باستخدام Web APIs وWebAssembly.",
       "storageTitle": "ما الذي يُحفَظ محلياً على جهازك",
       "storageItems": [
         "jk_theme وjk_locale وjk_sidebar_collapsed وjk_support_dismissed في localStorage لحفظ تفضيلات الواجهة.",
@@ -209,7 +209,7 @@
     "statusReady": "جاهز · تنفيذ محلي",
     "loadingTool": "جارٍ تحميل وحدة الأداة المحلية...",
     "toolUnavailableTitle": "وحدة الأداة بانتظار التحميل الدفعي",
-    "toolUnavailableDesc": "مسار هذه الأداة محجوز في فهرس Jellykit Site وسيعمل فور تحميل حزمة التصنيف الخاصة به.",
+    "toolUnavailableDesc": "مسار هذه الأداة محجوز في فهرس ToolBox وسيعمل فور تحميل حزمة التصنيف الخاصة به.",
     "favoriteAdd": "إضافة إلى المفضلة",
     "favoriteRemove": "إزالة من المفضلة"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "بلا تكاليف خادم",
-      "title": "ادعم Jellykit Site",
+      "title": "ادعم ToolBox",
       "message": "لا أتحمل أي تكاليف خادم، لذا لا تشترِ لي قهوة — تابعني على X بدلاً من ذلك!",
       "cta": "تابع @arorabuilds على X",
       "later": "ربما لاحقاً",

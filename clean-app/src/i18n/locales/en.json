@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — 548+ Free Offline Browser Tools",
+    "homeTitle": "ToolBox — 548+ Free Offline Browser Tools",
     "homeDescription": "Images, PDFs, data, code, files, and LaTeX processed 100% locally in your browser. Zero uploads, zero tracking."
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "Search everything",
     "home": "Home",
     "recent": "Recent",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · RUNS IN YOUR BROWSER",
+    "eyebrow": "ToolBox · RUNS IN YOUR BROWSER",
     "usersBadge": "3.0000000+ USERS",
     "headlinePart1": "EVERYTHING YOU NEED.",
     "headlinePart2": "RIGHT IN YOUR",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "EMAIL WICKEDCROC FOR A SPOT",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ users →",
     "sponsorEmailArrow": "wickedcroc@gmail.com →",
-    "sponsorReach": "Reach 3.0000000+ users on Jellykit Site",
+    "sponsorReach": "Reach 3.0000000+ users on ToolBox",
     "categoriesHeading": "Browse 12 Local Categories",
     "categoriesSub": "Every tool runs offline inside your browser tab.",
     "popularHeading": "Featured Local Tools"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "Career & Sponsors",
-      "subtitle": "Sponsor Jellykit Site or collaborate on zero-server browser software.",
+      "subtitle": "Sponsor ToolBox or collaborate on zero-server browser software.",
       "reachBadge": "3.0000000+ users · 548+ Local Tools · 100% Offline & Private",
       "sponsorCardTitle": "Sponsor Spot Available",
-      "sponsorCardBody": "Jellykit Site runs with zero backend servers and zero tracking. Reach developers, designers, writers, and privacy-focused users directly on the dashboard.",
+      "sponsorCardBody": "ToolBox runs with zero backend servers and zero tracking. Reach developers, designers, writers, and privacy-focused users directly on the dashboard.",
       "sponsorCta": "Email wickedcroc for a spot",
       "collabTitle": "Open Source & Craft",
       "collabBody": "Built by Vishal Arora (@arorabuilds). Interested in sponsoring a slot, proposing a local-first tool integration, or collaborating? Reach out directly by email or on X."
@@ -161,7 +161,7 @@
       "title": "Privacy Policy",
       "subtitle": "100% client-side execution. Zero uploads, zero analytics, zero tracking.",
       "promiseTitle": "Your files never leave this device",
-      "promiseBody": "Jellykit Site processes images, PDFs, audio, video, CSV/JSON data, cryptography, and LaTeX documents exclusively inside your browser tab using Web APIs and WebAssembly.",
+      "promiseBody": "ToolBox processes images, PDFs, audio, video, CSV/JSON data, cryptography, and LaTeX documents exclusively inside your browser tab using Web APIs and WebAssembly.",
       "storageTitle": "What is stored locally on your device",
       "storageItems": [
         "jk_theme, jk_locale, jk_sidebar_collapsed, and jk_support_dismissed in localStorage for UI preferences.",
@@ -209,7 +209,7 @@
     "statusReady": "Ready · local execution",
     "loadingTool": "Loading local tool module...",
     "toolUnavailableTitle": "Tool module pending batch load",
-    "toolUnavailableDesc": "This tool route is reserved in the Jellykit Site catalog and activates when its category batch is loaded.",
+    "toolUnavailableDesc": "This tool route is reserved in the ToolBox catalog and activates when its category batch is loaded.",
     "favoriteAdd": "Add to favorites",
     "favoriteRemove": "Remove from favorites"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "NO SERVER COSTS",
-      "title": "Support Jellykit Site",
+      "title": "Support ToolBox",
       "message": "I have no server costs, so don’t buy me a coffee — follow me on X instead!",
       "cta": "Follow @arorabuilds on X",
       "later": "Maybe later",

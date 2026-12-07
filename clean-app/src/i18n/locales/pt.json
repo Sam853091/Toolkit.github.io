@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — Mais de 548 ferramentas offline gratuitas no navegador",
+    "homeTitle": "ToolBox — Mais de 548 ferramentas offline gratuitas no navegador",
     "homeDescription": "Imagens, PDFs, dados, código, arquivos e LaTeX processados 100% localmente no seu navegador. Zero envios, zero rastreamento."
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "Pesquisar tudo",
     "home": "Início",
     "recent": "Recentes",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · RODA NO SEU NAVEGADOR",
+    "eyebrow": "ToolBox · RODA NO SEU NAVEGADOR",
     "usersBadge": "3.0000000+ USUÁRIOS",
     "headlinePart1": "TUDO O QUE VOCÊ PRECISA.",
     "headlinePart2": "DIRETO NO SEU",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "ENVIE UM E-MAIL PARA WICKEDCROC POR UM ESPAÇO",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ usuários →",
     "sponsorEmailArrow": "wickedcroc@gmail.com →",
-    "sponsorReach": "Alcance 3.0000000+ usuários no Jellykit Site",
+    "sponsorReach": "Alcance 3.0000000+ usuários no ToolBox",
     "categoriesHeading": "Explore 12 categorias locais",
     "categoriesSub": "Cada ferramenta roda offline dentro da aba do seu navegador.",
     "popularHeading": "Ferramentas locais em destaque"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "Carreira e patrocinadores",
-      "subtitle": "Patrocine o Jellykit Site ou colabore em software de navegador sem servidor.",
+      "subtitle": "Patrocine o ToolBox ou colabore em software de navegador sem servidor.",
       "reachBadge": "3.0000000+ usuários · 548+ ferramentas locais · 100% offline e privado",
       "sponsorCardTitle": "Espaço de patrocínio disponível",
-      "sponsorCardBody": "O Jellykit Site roda sem servidores de backend e sem rastreamento. Alcance desenvolvedores, designers, escritores e usuários focados em privacidade diretamente no painel.",
+      "sponsorCardBody": "O ToolBox roda sem servidores de backend e sem rastreamento. Alcance desenvolvedores, designers, escritores e usuários focados em privacidade diretamente no painel.",
       "sponsorCta": "Envie um e-mail para wickedcroc por um espaço",
       "collabTitle": "Código aberto e dedicação",
       "collabBody": "Criado por Vishal Arora (@arorabuilds). Tem interesse em patrocinar um espaço, propor a integração de uma ferramenta local-first ou colaborar? Entre em contato diretamente por e-mail ou no X."
@@ -161,7 +161,7 @@
       "title": "Política de privacidade",
       "subtitle": "Execução 100% no lado do cliente. Zero envios, zero análises, zero rastreamento.",
       "promiseTitle": "Seus arquivos nunca saem deste dispositivo",
-      "promiseBody": "O Jellykit Site processa imagens, PDFs, áudio, vídeo, dados CSV/JSON, criptografia e documentos LaTeX exclusivamente dentro da aba do seu navegador usando Web APIs e WebAssembly.",
+      "promiseBody": "O ToolBox processa imagens, PDFs, áudio, vídeo, dados CSV/JSON, criptografia e documentos LaTeX exclusivamente dentro da aba do seu navegador usando Web APIs e WebAssembly.",
       "storageTitle": "O que é armazenado localmente no seu dispositivo",
       "storageItems": [
         "jk_theme, jk_locale, jk_sidebar_collapsed e jk_support_dismissed em localStorage para preferências de interface.",
@@ -209,7 +209,7 @@
     "statusReady": "Pronto · execução local",
     "loadingTool": "Carregando módulo local da ferramenta...",
     "toolUnavailableTitle": "Módulo da ferramenta aguardando carregamento em lote",
-    "toolUnavailableDesc": "Esta rota de ferramenta está reservada no catálogo do Jellykit Site e é ativada quando o lote da sua categoria é carregado.",
+    "toolUnavailableDesc": "Esta rota de ferramenta está reservada no catálogo do ToolBox e é ativada quando o lote da sua categoria é carregado.",
     "favoriteAdd": "Adicionar aos favoritos",
     "favoriteRemove": "Remover dos favoritos"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "SEM CUSTOS DE SERVIDOR",
-      "title": "Apoie o Jellykit Site",
+      "title": "Apoie o ToolBox",
       "message": "Não tenho custos de servidor, então não me pague um café — siga-me no X!",
       "cta": "Seguir @arorabuilds no X",
       "later": "Talvez depois",

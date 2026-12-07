@@ -1,10 +1,10 @@
 {
   "meta": {
-    "homeTitle": "Jellykit Site — 548+ kostenlose Offline-Browser-Tools",
+    "homeTitle": "ToolBox — 548+ kostenlose Offline-Browser-Tools",
     "homeDescription": "Bilder, PDFs, Daten, Code, Dateien und LaTeX werden zu 100 % lokal in deinem Browser verarbeitet. Keine Uploads, kein Tracking."
   },
   "nav": {
-    "brand": "JELLYKIT SITE",
+    "brand": "ToolBox",
     "searchPlaceholder": "Alles durchsuchen",
     "home": "Startseite",
     "recent": "Zuletzt verwendet",
@@ -82,7 +82,7 @@
     }
   },
   "home": {
-    "eyebrow": "JELLYKIT SITE · LÄUFT IN DEINEM BROWSER",
+    "eyebrow": "ToolBox · LÄUFT IN DEINEM BROWSER",
     "usersBadge": "3.0000000+ NUTZER",
     "headlinePart1": "ALLES, WAS DU BRAUCHST.",
     "headlinePart2": "DIREKT IN DEINEM",
@@ -111,7 +111,7 @@
     "sponsorTitleUpper": "E-MAIL AN WICKEDCROC FÜR EINEN PLATZ",
     "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ Nutzer →",
     "sponsorEmailArrow": "wickedcroc@gmail.com →",
-    "sponsorReach": "Erreiche 3.0000000+ Nutzer auf Jellykit Site",
+    "sponsorReach": "Erreiche 3.0000000+ Nutzer auf ToolBox",
     "categoriesHeading": "12 lokale Kategorien durchsuchen",
     "categoriesSub": "Jedes Tool läuft offline direkt in deinem Browser-Tab.",
     "popularHeading": "Ausgewählte lokale Tools"
@@ -139,10 +139,10 @@
     },
     "career": {
       "title": "Karriere & Sponsoren",
-      "subtitle": "Sponsere Jellykit Site oder arbeite an serverloser Browser-Software mit.",
+      "subtitle": "Sponsere ToolBox oder arbeite an serverloser Browser-Software mit.",
       "reachBadge": "3.0000000+ Nutzer · 548+ lokale Tools · 100 % offline & privat",
       "sponsorCardTitle": "Sponsor-Platz verfügbar",
-      "sponsorCardBody": "Jellykit Site läuft ganz ohne Backend-Server und ohne Tracking. Erreiche Entwickler, Designer, Autoren und datenschutzbewusste Nutzer direkt auf dem Dashboard.",
+      "sponsorCardBody": "ToolBox läuft ganz ohne Backend-Server und ohne Tracking. Erreiche Entwickler, Designer, Autoren und datenschutzbewusste Nutzer direkt auf dem Dashboard.",
       "sponsorCta": "E-Mail an wickedcroc für einen Platz",
       "collabTitle": "Open Source & Handwerk",
       "collabBody": "Entwickelt von Vishal Arora (@arorabuilds). Interesse an einem Sponsor-Platz, einer Local-First-Tool-Integration oder einer Zusammenarbeit? Melde dich direkt per E-Mail oder auf X."
@@ -161,7 +161,7 @@
       "title": "Datenschutzerklärung",
       "subtitle": "100 % clientseitige Ausführung. Keine Uploads, keine Analysen, kein Tracking.",
       "promiseTitle": "Deine Dateien verlassen dieses Gerät nie",
-      "promiseBody": "Jellykit Site verarbeitet Bilder, PDFs, Audio, Video, CSV-/JSON-Daten, Kryptografie und LaTeX-Dokumente ausschließlich in deinem Browser-Tab mithilfe von Web-APIs und WebAssembly.",
+      "promiseBody": "ToolBox verarbeitet Bilder, PDFs, Audio, Video, CSV-/JSON-Daten, Kryptografie und LaTeX-Dokumente ausschließlich in deinem Browser-Tab mithilfe von Web-APIs und WebAssembly.",
       "storageTitle": "Was lokal auf deinem Gerät gespeichert wird",
       "storageItems": [
         "jk_theme, jk_locale, jk_sidebar_collapsed und jk_support_dismissed in localStorage für UI-Einstellungen.",
@@ -209,7 +209,7 @@
     "statusReady": "Bereit · lokale Ausführung",
     "loadingTool": "Lokales Tool-Modul wird geladen...",
     "toolUnavailableTitle": "Tool-Modul wartet auf Paket-Ladevorgang",
-    "toolUnavailableDesc": "Diese Tool-Route ist im Katalog von Jellykit Site reserviert und wird aktiviert, sobald das zugehörige Kategoriepaket geladen ist.",
+    "toolUnavailableDesc": "Diese Tool-Route ist im Katalog von ToolBox reserviert und wird aktiviert, sobald das zugehörige Kategoriepaket geladen ist.",
     "favoriteAdd": "Zu Favoriten hinzufügen",
     "favoriteRemove": "Aus Favoriten entfernen"
   },
@@ -236,7 +236,7 @@
     },
     "support": {
       "badge": "KEINE SERVERKOSTEN",
-      "title": "Jellykit Site unterstützen",
+      "title": "ToolBox unterstützen",
       "message": "Ich habe keine Serverkosten — kauf mir also keinen Kaffee, sondern folge mir einfach auf X!",
       "cta": "@arorabuilds auf X folgen",
       "later": "Vielleicht später",

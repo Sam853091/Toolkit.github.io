@@ -1,4 +1,6 @@
-# Jellykit Site
+# ToolBox
+
+An independent browser toolbox inspired by [Abhinav Jha’s Jellykit](https://jellykit.site/). ToolBox is unaffiliated with jellykit.site.
 
 **548+ free, offline, privacy-first browser tools** — images, PDFs, data, code, files, audio/video, security, and LaTeX processed 100% locally inside your browser tab. Zero uploads, zero tracking, zero server costs.
 
